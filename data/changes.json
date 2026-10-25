@@ -1,6 +1,31 @@
 {
- "as_of": "2026-10-18",
+ "as_of": "2026-10-25",
  "records": [
+  {
+   "date": "2026-10-25",
+   "items": [
+    {
+     "type": "data",
+     "text_en": "MoJ week of 2026-10-11: QAR 500.9m registered, 210 deals (78 apartments).",
+     "text_ar": "أسبوع 2026-10-11 (وزارة العدل): 500.9 مليون ر.ق مسجلة، 210 صفقة (78 شقة)."
+    },
+    {
+     "type": "rent",
+     "text_en": "lusail studio median asking rent QAR 6,000 → 4,700.",
+     "text_ar": "lusail studio: متوسط الإيجار المعروض 6,000 ← 4,700 ر.ق."
+    },
+    {
+     "type": "rent",
+     "text_en": "legtaifiya studio median asking rent QAR 4,800 → 3,800.",
+     "text_ar": "legtaifiya studio: متوسط الإيجار المعروض 4,800 ← 3,800 ر.ق."
+    },
+    {
+     "type": "rent",
+     "text_en": "al-dafna studio median asking rent QAR 6,250 → 7,000.",
+     "text_ar": "al-dafna studio: متوسط الإيجار المعروض 6,250 ← 7,000 ر.ق."
+    }
+   ]
+  },
   {
    "date": "2026-10-18",
    "items": [
