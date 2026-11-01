@@ -1,6 +1,31 @@
 {
- "as_of": "2026-10-25",
+ "as_of": "2026-11-01",
  "records": [
+  {
+   "date": "2026-11-01",
+   "items": [
+    {
+     "type": "data",
+     "text_en": "MoJ week of 2026-10-18: QAR 600.4m registered, 138 deals (41 apartments).",
+     "text_ar": "أسبوع 2026-10-18 (وزارة العدل): 600.4 مليون ر.ق مسجلة، 138 صفقة (41 شقة)."
+    },
+    {
+     "type": "price",
+     "text_en": "Rawah Residence: starting price QAR 1,561,163 → 2,077,602.",
+     "text_ar": "Rawah Residence: سعر البداية 1,561,163 ← 2,077,602 ر.ق."
+    },
+    {
+     "type": "rent",
+     "text_en": "al-sadd studio median asking rent QAR 4,999 → 4,350.",
+     "text_ar": "al-sadd studio: متوسط الإيجار المعروض 4,999 ← 4,350 ر.ق."
+    },
+    {
+     "type": "rent",
+     "text_en": "al-wakra 1br median asking rent QAR 2,725 → 3,100.",
+     "text_ar": "al-wakra 1br: متوسط الإيجار المعروض 2,725 ← 3,100 ر.ق."
+    }
+   ]
+  },
   {
    "date": "2026-10-25",
    "items": [

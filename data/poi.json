@@ -1,5 +1,5 @@
 {
- "as_of": "2026-10-11",
+ "as_of": "2026-11-01",
  "source": "OpenStreetMap contributors (ODbL), via Overpass API",
  "source_url": "https://www.openstreetmap.org/copyright",
  "records": [
@@ -474,6 +474,14 @@
    "name_ar": "دي بي اس-مدرسة مونارك الدولية",
    "lat": 25.14908,
    "lng": 51.53451
+  },
+  {
+   "id": "school-n14321935330",
+   "type": "school",
+   "name_en": "Philippine School Doha",
+   "name_ar": "Philippine School Doha",
+   "lat": 25.21056,
+   "lng": 51.52118
   },
   {
    "id": "school-w139710774",
