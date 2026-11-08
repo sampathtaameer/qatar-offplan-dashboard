@@ -1,6 +1,26 @@
 {
- "as_of": "2026-11-01",
+ "as_of": "2026-11-08",
  "records": [
+  {
+   "date": "2026-11-08",
+   "items": [
+    {
+     "type": "data",
+     "text_en": "MoJ week of 2026-10-25: QAR 572.5m registered, 130 deals (30 apartments).",
+     "text_ar": "أسبوع 2026-10-25 (وزارة العدل): 572.5 مليون ر.ق مسجلة، 130 صفقة (30 شقة)."
+    },
+    {
+     "type": "rent",
+     "text_en": "fereej-bin-mahmoud 2br median asking rent QAR 7,000 → 8,250.",
+     "text_ar": "fereej-bin-mahmoud 2br: متوسط الإيجار المعروض 7,000 ← 8,250 ر.ق."
+    },
+    {
+     "type": "rent",
+     "text_en": "najma 1br median asking rent QAR 4,500 → 4,000.",
+     "text_ar": "najma 1br: متوسط الإيجار المعروض 4,500 ← 4,000 ر.ق."
+    }
+   ]
+  },
   {
    "date": "2026-11-01",
    "items": [
