@@ -1,6 +1,26 @@
 {
- "as_of": "2026-11-08",
+ "as_of": "2026-11-15",
  "records": [
+  {
+   "date": "2026-11-15",
+   "items": [
+    {
+     "type": "data",
+     "text_en": "MoJ week of 2026-11-01: QAR 665.8m registered, 294 deals (84 apartments).",
+     "text_ar": "أسبوع 2026-11-01 (وزارة العدل): 665.8 مليون ر.ق مسجلة، 294 صفقة (84 شقة)."
+    },
+    {
+     "type": "rent",
+     "text_en": "the-pearl 2br median asking rent QAR 11,000 → 12,571.",
+     "text_ar": "the-pearl 2br: متوسط الإيجار المعروض 11,000 ← 12,571 ر.ق."
+    },
+    {
+     "type": "rent",
+     "text_en": "al-mansoura studio median asking rent QAR 2,550 → 2,950.",
+     "text_ar": "al-mansoura studio: متوسط الإيجار المعروض 2,550 ← 2,950 ر.ق."
+    }
+   ]
+  },
   {
    "date": "2026-11-08",
    "items": [
