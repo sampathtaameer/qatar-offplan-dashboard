@@ -92,3 +92,4 @@ https://moj.gov.qa/sites/default/files/2026-10/en18-10-2026_22-10-2026.csv
 https://moj.gov.qa/sites/default/files/2026-11/EN%2025-10-2026__29-10-2026.csv
 https://moj.gov.qa/sites/default/files/2026-11/EN%2001-11-2026__05-11-2026.csv
 https://moj.gov.qa/sites/default/files/2026-11/en08-11-2026_12-11-2026.csv
+https://moj.gov.qa/sites/default/files/2026-11/en15-11-2026_19-11-2026.csv
